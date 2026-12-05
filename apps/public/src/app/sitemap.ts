@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function sitemap():MetadataRoute.Sitemap{const base="https://mamageeandsons.com";return ["","/menu","/order","/about","/reservations","/contact","/login","/sign-up","/account","/forgot-password","/privacy","/terms"].map((path,index)=>({url:`${base}${path}`,lastModified:new Date(),changeFrequency:index<3?"weekly":"monthly",priority:index===0?1:index<5?.8:.6}))}

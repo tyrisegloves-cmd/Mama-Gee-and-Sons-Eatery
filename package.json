@@ -1,0 +1,23 @@
+{
+  "name": "mama-gee-and-sons",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:public",
+    "dev:public": "npm run dev -w @mama-gee/public",
+    "build": "npm run build:public",
+    "build:public": "npm run build -w @mama-gee/public",
+    "start:public": "npm run start -w @mama-gee/public",
+    "typecheck": "npm run typecheck:shared && npm run typecheck:public",
+    "typecheck:public": "npm run typecheck -w @mama-gee/public",
+    "typecheck:shared": "npm run typecheck -w @mama-gee/shared",
+    "lint": "npm run lint:public",
+    "lint:public": "npm run lint -w @mama-gee/public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
